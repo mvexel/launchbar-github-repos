@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.mvexel.LaunchBar.action.GitHubRepos</string>
+	<key>CFBundleName</key>
+	<string>GitHub Repos</string>
+	<key>CFBundleVersion</key>
+	<string>1.2</string>
+	<key>LBDescription</key>
+	<dict>
+		<key>LBAuthor</key>
+		<string>Martijn</string>
+		<key>LBRequirements</key>
+		<string>GitHub CLI (gh), signed in to github.com.</string>
+		<key>LBSummary</key>
+		<string>Browse your GitHub repositories with Return or press Space to search. Return opens a repo. Right Arrow shows Issues, Pull Requests, and clone URLs. Select Refresh repositories to update the saved list.</string>
+	</dict>
+	<key>LBRequirements</key>
+	<string>GitHub CLI (gh), signed in to github.com.</string>
+	<key>LBScripts</key>
+	<dict>
+		<key>LBDefaultScript</key>
+		<dict>
+			<key>LBAcceptedArgumentTypes</key>
+			<array>
+				<string>string</string>
+			</array>
+			<key>LBKeepWindowActive</key>
+			<true/>
+			<key>LBLiveFeedbackEnabled</key>
+			<true/>
+			<key>LBReturnsResult</key>
+			<true/>
+			<key>LBScriptName</key>
+			<string>default.sh</string>
+		</dict>
+	</dict>
+	<key>LBTextInputTitle</key>
+	<string>Repos</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>10.15</string>
+</dict>
+</plist>
